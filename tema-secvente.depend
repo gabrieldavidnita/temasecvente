@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1779652634 source:c:\mycode\initiere\tema-secvente\main.cpp
+	"solutii.h"
+
+1779652554 c:\mycode\initiere\tema-secvente\solutii.h
+	<iostream>
+	<fstream>
+	"tema.h"
+
+1779652573 c:\mycode\initiere\tema-secvente\tema.h
+	<iostream>
+	<iostream>
+	<iostream>
+
